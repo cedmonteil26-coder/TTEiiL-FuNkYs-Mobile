@@ -1,0 +1,11 @@
+TTEiiL-FuNkY’s Mobile V4 — PWA
+
+1. IMPORTANT : sur la V3 actuelle, onglet Projet > Exporter les données. Conserver le JSON de sauvegarde.
+2. Déployer TOUS les fichiers de ce dossier à la racine d’un site statique HTTPS (GitHub Pages, Netlify, etc.).
+3. Ouvrir l’URL HTTPS du site avec Chrome Android > menu > Installer l’application / Ajouter à l’écran d’accueil.
+4. Dans la V4, onglet Projet > Importer une sauvegarde JSON (export V3 compatible).
+5. Vérifier les découvertes et cases cochées avant de supprimer quoi que ce soit.
+
+Attention : ouvrir index.html directement via content:// ou file:// NE PERMET PAS d’installer la PWA. La V4 ne se connecte pas encore au ROG/Discogs/Shazam. La connexion à Navidrome n’est pas incluse. Aucune donnée n’est envoyée à un serveur par cette version.
+
+V3 originale non modifiée. Les données restent propres à chaque origine de navigateur, d’où l’export/import indispensable.
